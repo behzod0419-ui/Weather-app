@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WEATHERX</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-animation"></div>
+  <div class="particles" id="particles"></div>
+
+  <main class="app">
+    <header class="header fade-up">
+      <h1>WEATHERX</h1>
+      <p>Experience weather beautifully.</p>
+    </header>
+
+    <section class="search-box fade-up">
+      <input type="text" id="cityInput" placeholder="Search city..." />
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <section class="weather-card fade-up" id="weatherCard">
+      <div class="weather-top">
+        <div>
+          <h2 id="city">Tashkent</h2>
+          <p id="condition">Sunny</p>
+        </div>
+        <div id="weatherIcon" class="weather-icon">☀️</div>
+      </div>
+
+      <h3 id="temp">28°C</h3>
+
+      <div class="weather-info">
+        <div class="info-box">
+          <span>Humidity</span>
+          <strong id="humidity">45%</strong>
+        </div>
+        <div class="info-box">
+          <span>Wind</span>
+          <strong id="wind">12 km/h</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
